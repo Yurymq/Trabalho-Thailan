@@ -1,0 +1,9 @@
+venv/
+backend/venv/
+node_modules/
+.expo/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+.vscode/
