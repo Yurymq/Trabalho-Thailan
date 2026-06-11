@@ -1,0 +1,1 @@
+Nosso repositório no GitHub continha os commits e as branches do projeto. No entanto, durante o envio, parte do conteúdo foi publicada de forma incompleta. Ao tentarmos atualizar o repositório, acabou sendo criada uma subpasta indevidamente, o que impediu a execução correta dos comandos do Git e dificultou a sincronização do projeto com o GitHub.
